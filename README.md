@@ -1,13 +1,13 @@
 🇬🇧 **English** · [🇮🇹 Italiano](README.it.md) · [🇪🇸 Español](README.es.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md)
 
-# PRIVATE-SHAZAM
+# HEARDY
 
-![PRIVATE-SHAZAM demo: listening then matched](docs/demo-shazam-en.gif)
+![HEARDY demo: listening then matched](docs/demo-heardy-en.gif)
 
 Private music recognition for PC, Android and iOS. Fingerprints stay on
 your device — no cloud, no account, no tracking.
 
-![PRIVATE-SHAZAM match screen](docs/screenshot-shazam-en.png)
+![HEARDY match screen](docs/screenshot-heardy-en.png)
 
 ## How it works
 
@@ -18,7 +18,7 @@ your device — no cloud, no account, no tracking.
 
 ## The three builds
 
-- **PC** (`pc/`): real Python engine + CLI (`privazam add/list/id/listen`),
+- **PC** (`pc/`): real Python engine + CLI (`heardy add/list/id/listen`),
   SQLite library, tested in CI.
 - **Android** (`android/`): Kotlin app (mic → fingerprints → Room-less
   SQLite), same algorithm, JVM unit tests.
@@ -26,6 +26,9 @@ your device — no cloud, no account, no tracking.
   same algorithm, upgrade path to SwiftData.
 - Contract all three implement: `docs/ALGORITHM.md`. Privacy promise:
   `docs/PRIVACY.md`. Mobile notes: `docs/MOBILE.md`.
+- Listening UI: black screen, vibrating circle while it listens, implosion
+  into the title, then links to YouTube, Spotify, Apple Music and more
+  below the track.
 
 ## PC quickstart
 
@@ -33,8 +36,8 @@ your device — no cloud, no account, no tracking.
     source .venv/bin/activate
     pip install -e "pc[dev]"
     cd pc && pytest
-    privazam add song.wav --title "Midnight Sun" --artist "Neon Coast"
-    privazam listen --seconds 10
+    heardy add song.wav --title "Midnight Sun" --artist "Neon Coast"
+    heardy listen --seconds 10
 
 ## Honest limits
 
