@@ -1,4 +1,4 @@
-# PRIVATE-SHAZAM — promessa di privacy
+# HEARDY — promessa di privacy
 
 1. **Tutto on-device.** Impronte, libreria e registrazioni non lasciano mai
    il dispositivo. Il codice non contiene chiamate di rete nel percorso audio.
@@ -11,7 +11,7 @@
 
 ## Verifica in 1 minuto
 
-- PC: `git grep -ri "http\|urlopen\|requests\|socket" pc/privazam/` → zero nel
+- PC: `git grep -ri "http\|urlopen\|requests\|socket" pc/heardy/` → zero nel
   percorso audio (solo i test usano `tmp_path` locale).
 - Android: `grep -ri "INTERNET" android/` → nessun permesso rete nel manifest.
 - iOS: nessuna `URLSession` in `ios/`.
