@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from privazam import audio
+from heardy import audio
 
 
 def test_wav_roundtrip_and_resample(tmp_path):
