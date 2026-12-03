@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "privazam"
+name = "heardy"
 version = "0.1.0"
 description = "Private on-device music recognition (PC engine)"
 requires-python = ">=3.11"
@@ -20,11 +20,11 @@ mic = [
 ]
 
 [project.scripts]
-privazam = "privazam.cli:main"
+heardy = "heardy.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["pc"]
-include = ["privazam*"]
+include = ["heardy*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
