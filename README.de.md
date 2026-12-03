@@ -1,13 +1,13 @@
 [🇬🇧 English](README.md) · [🇮🇹 Italiano](README.it.md) · [🇪🇸 Español](README.es.md) · [🇫🇷 Français](README.fr.md) · 🇩🇪 **Deutsch**
 
-# PRIVATE-SHAZAM
+# HEARDY
 
-![PRIVATE-SHAZAM-Demo: Zuhören und dann erkannt](docs/demo-shazam-de.gif)
+![HEARDY-Demo: Zuhören und dann erkannt](docs/demo-heardy-de.gif)
 
 Private Musikerkennung für PC, Android und iOS. Fingerabdrücke bleiben auf
 deinem Gerät — keine Cloud, kein Konto, kein Tracking.
 
-![PRIVATE-SHAZAM-Trefferbildschirm](docs/screenshot-shazam-de.png)
+![HEARDY-Trefferbildschirm](docs/screenshot-heardy-de.png)
 
 ## Funktionsweise
 
@@ -18,7 +18,7 @@ deinem Gerät — keine Cloud, kein Konto, kein Tracking.
 
 ## Die drei Versionen
 
-- **PC** (`pc/`): echte Python-Engine + CLI (`privazam add/list/id/listen`),
+- **PC** (`pc/`): echte Python-Engine + CLI (`heardy add/list/id/listen`),
   SQLite-Bibliothek, in CI getestet.
 - **Android** (`android/`): Kotlin-App (Mikro → Fingerabdrücke → SQLite),
   gleicher Algorithmus, JVM-Unit-Tests.
@@ -26,6 +26,9 @@ deinem Gerät — keine Cloud, kein Konto, kein Tracking.
   gleicher Algorithmus, Weg zu SwiftData.
 - Gemeinsamer Vertrag: `docs/ALGORITHM.md`. Datenschutzversprechen:
   `docs/PRIVACY.md`. Mobile Hinweise: `docs/MOBILE.md`.
+- Hör-Ansicht: schwarzer Hintergrund, vibrierender Kreis beim Zuhören,
+  Implosion zum Titel, darunter Links zu YouTube, Spotify,
+  Apple Music und mehr.
 
 ## Schnellstart am PC
 
@@ -33,8 +36,8 @@ deinem Gerät — keine Cloud, kein Konto, kein Tracking.
     source .venv/bin/activate
     pip install -e "pc[dev]"
     cd pc && pytest
-    privazam add song.wav --title "Midnight Sun" --artist "Neon Coast"
-    privazam listen --seconds 10
+    heardy add song.wav --title "Midnight Sun" --artist "Neon Coast"
+    heardy listen --seconds 10
 
 ## Ehrliche Grenzen
 
