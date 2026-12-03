@@ -1,4 +1,4 @@
-# PRIVATE-SHAZAM — algoritmo in una pagina (contratto a 3 vie)
+# HEARDY — algoritmo in una pagina (contratto a 3 vie)
 
 Python (`pc/`), Kotlin (`android/`) e Swift (`ios/`) implementano
 **esattamente** questi parametri. Stessi campioni in ingresso →
