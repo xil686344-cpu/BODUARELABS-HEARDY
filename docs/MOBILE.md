@@ -1,4 +1,4 @@
-# PRIVATE-SHAZAM — note mobile
+# HEARDY — note mobile
 
 ## Android (Android Studio)
 
@@ -11,11 +11,19 @@
 
 ## iOS (Xcode 15+)
 
-1. Apri `ios/` come cartella (o crea un progetto e trascina `Privazam/*.swift`).
+1. Apri `ios/` come cartella (o crea un progetto e trascina `Heardy/*.swift`).
 2. Target iOS 17+, aggiungi `NSMicrophoneUsageDescription` all'Info del target.
 3. Esegui su iPhone vero (il simulatore non ha microfono reale).
 4. La libreria è un JSON nei Documenti dell'app; via di crescita: SwiftData
    con lo stesso schema logico (brani + hash + t).
+
+## Schermata di ascolto (nuova grafica)
+
+Sfondo nero, cerchio bianco che vibra mentre ascolta (anelli d'eco +
+arco di progresso), poi implosione nel titolo con score/confidenza e
+sotto i link alla traccia: YouTube, Spotify, Apple Music, SoundCloud
+(ricerca per `titolo + artista`, si aprono nel browser/app — la libreria
+di impronte resta comunque solo sul dispositivo, niente rete per il match).
 
 ## Parità verificata a mano
 
