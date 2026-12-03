@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from privazam import audio
+from heardy import audio
 
 SR = 8000
 
