@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from privazam import fingerprint, spectrum
+from heardy import fingerprint, spectrum
 from tests.synth import tone
 
 
