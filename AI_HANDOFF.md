@@ -1,6 +1,6 @@
-# PRIVATE-SHAZAM — consegne per la prossima IA
+# HEARDY — consegne per la prossima IA
 
-Shazam privato: riconoscimento musicale tutto sul dispositivo, su PC,
+Heardy: riconoscimento musicale tutto sul dispositivo, su PC,
 Android e iOS. Mai rete nel percorso audio.
 
 ## Requisiti principali
