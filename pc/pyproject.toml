@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privazam"
+version = "0.1.0"
+description = "Private on-device music recognition (PC engine)"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+mic = [
+  "sounddevice>=0.4",
+]
+
+[project.scripts]
+privazam = "privazam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["pc"]
+include = ["privazam*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
