@@ -1,7 +1,7 @@
 """Match vero: estratto rumoroso di A deve vincere su B."""
 
-from privazam import fingerprint, matcher
-from privazam.db import SongDb
+from heardy import fingerprint, matcher
+from heardy.db import SongDb
 from tests.synth import excerpt_with_noise, song_a, song_b
 
 
